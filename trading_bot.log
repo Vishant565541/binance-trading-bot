@@ -1,0 +1,4 @@
+2025-11-23 10:54:32,097 - TradingBot - INFO - BasicBot initialized in TESTNET mode
+2025-11-23 10:57:37,684 - TradingBot - INFO - BasicBot initialized in TESTNET mode
+2025-11-23 10:58:12,066 - TradingBot - INFO - Placing MARKET BUY order: 2.0 BTCUSDT
+2025-11-23 10:58:12,429 - TradingBot - ERROR - Binance API Error: 401 - Invalid API-key, IP, or permissions for action
